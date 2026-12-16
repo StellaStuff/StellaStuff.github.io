@@ -1,11 +1,10 @@
 body{
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
   background-image: url(img/stars.gif);
   color: #fff;
 
 }
-
 
 a:link {
   color: #84f;
@@ -21,6 +20,25 @@ a:hover {
   color: #44f;
 }
 
+/* supa secreet linkz */
+
+.hiddenA:link {
+  color: #fff;
+}
+
+/* visited link */
+.hiddenA:visited {
+  color: #fff;
+}
+
+/* mouse over link */
+.hiddenA:hover {
+  color: #fff;
+}
+
+.hiddenA {
+  text-decoration: none;
+}
 
 .header {
   outline: 0.1em solid #84f;
@@ -51,6 +69,7 @@ a:hover {
   position: relative;
   left: calc(-50vw + 50%);
   font-style: italic;
+  font-family: Georgia, Times, serif;
 }
 
 .tickertape {
@@ -80,6 +99,11 @@ a:hover {
 
 main {
 
+}
+
+strong {
+  font-style: italic;
+  color: #dbf;
 }
 
 .stuff {
